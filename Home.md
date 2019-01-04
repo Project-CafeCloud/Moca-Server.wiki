@@ -70,9 +70,9 @@
 | GET    | /user/{user_id}/follower                                     | 팔로워 조회                                    |      |
 | GET    | /search/{user_id}/following                                  | 팔로잉 검색                                    |      |
 | GET    | /search/{user_id}/follower                                   | 팔로워 검색                                    |      |
-| POST   | /message/{user_id값}                                         | 쪽지 보내기                                    |      |
+| POST   | /message/{user_id}                                         | 쪽지 보내기                                    |      |
 | GET    | /message                                                     | 쪽지 조회                                      |      |
-| GET    | /message/{user_id값}                                         | 상대방과 주고 받은 메세지 조회                 |      |
+| GET    | /message/{user_id}                                         | 상대방과 주고 받은 메세지 조회                 |      |
 | GET    | /push                                                        | 푸시 알림                                      |      |
 | GET    | /hot_place                                                   | 핫플레이스  조회                               | 선필 |
 | GET    | /district                                                    | 지역구 아이디 조회                             | 선필 |
