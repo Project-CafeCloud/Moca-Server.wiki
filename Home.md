@@ -91,7 +91,7 @@
 | GET    | /plus/{plus_subject_id}/detail                               | 해당 주제 게시글 상단 텍스트, 이미지           |      |
 | GET    | /plus/cafe/{plus_subject_id}                                 | 해당 게시글 카페 리스트 조회                   |      |
 | GET    | /search/{keyword}                                            | 카페 및 컨셉 검색                              |      |
-| GET    | /category/location/{cafe_address_district_id}<br />/signiture/{cafe_main_menu_id}<br />/concept/{cafe_concept_id} | 필터링된 카페 리스트 조회                      |      |
+| GET    |  | 필터링된 카페 리스트 조회                      |      |
 | POST   | /review                                                      | 리뷰 글 작성                                   | 지연 |
 | GET    | /review/{review_id}                                          | 리뷰 상세 조회                                 | 지연 |
 | GET    | /review/{cafe_id}/all                                        | 카페에서 리뷰 모아보기                         | 지연 |
