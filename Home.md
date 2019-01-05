@@ -13,8 +13,9 @@
   - [회원 탈퇴](회원탈퇴)
   - [마이페이지 조회](마이페이지조회)
   - [마이페이지 수정](마이페이지수정)
-  - 팔로우하기
-  - 언팔로우하기
+  - [팔로우 / 언팔로우하기](팔로우하기)
+  - [팔로워 조회](팔로워조회)
+  - [팔로잉 조회](팔로잉조회)
 - 멤버십 및 쿠폰 관련
   - [멤버십 리스트 조회](멤버십리스트조회)
   - [멤버십 적립](멤버십적립)
@@ -73,10 +74,9 @@
 | DELETE | /user/scrap                                               | 스크랩(찜)한 카페 삭제                         |      |
 | GET    | /coupon                                                   | 쿠폰 조회                                      | 선필 |
 | DELETE | /coupon                                                   | 쿠폰 사용해서 삭제                             | 선필 |
-| POST    | /user/follow                                             | 팔로우하기                                    |      |
-| DELETE    | /user/follow                                           | 언팔로우하기                                    |      |
-| GET    | /user/{user_id}/following                                 | 팔로잉 조회                                    |      |
-| GET    | /user/{user_id}/follower                                  | 팔로워 조회                                    |      |
+| POST    | /user/{user_id}/follow                                   | 팔로우하기                                    | 지연 |
+| GET    | /user/{user_id}/following                                 | 팔로잉 조회                                    | 지연 |
+| GET    | /user/{user_id}/follower                                  | 팔로워 조회                                    | 지연 |
 | GET    | /search/{user_id}/following                               | 팔로잉 검색                                    |      |
 | GET    | /search/{user_id}/follower                                | 팔로워 검색                                    |      |
 | POST   | /message/{user_id}                                        | 쪽지 보내기                                    |      |
