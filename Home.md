@@ -73,8 +73,8 @@
 | DELETE | /user/scrap                                               | 스크랩(찜)한 카페 삭제                         |      |
 | GET    | /coupon                                                   | 쿠폰 조회                                      | 선필 |
 | DELETE | /coupon                                                   | 쿠폰 사용해서 삭제                             | 선필 |
-| POST    | /user/follow                                             | 팔로잉 조회                                    |      |
-| DELETE    | /user/follow                                           | 팔로잉 조회                                    |      |
+| POST    | /user/follow                                             | 팔로우하기                                    |      |
+| DELETE    | /user/follow                                           | 언팔로우하기                                    |      |
 | GET    | /user/{user_id}/following                                 | 팔로잉 조회                                    |      |
 | GET    | /user/{user_id}/follower                                  | 팔로워 조회                                    |      |
 | GET    | /search/{user_id}/following                               | 팔로잉 검색                                    |      |
