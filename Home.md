@@ -43,7 +43,7 @@
 - 모카플러스 관련
   - [플러스 주제 리스트 조회](플러스주제리스트조회)
   - [플러스 주제 상세 조회](플러스주제상세조회)
-  - [플러스 컨텐츠 상세 조회](플러스컨텐츠상세조회)
+  - [플러스 컨텐츠 리스트 조회](플러스컨텐츠리스트조회)
 - 카페에 대한 리뷰 관련
   - [리뷰 상세 조회](리뷰상세조회)
   - [리뷰 작성](리뷰작성)
@@ -99,9 +99,9 @@
 | GET    | /cafe/hot_place/{hot_place_id}                            | 해당 핫플레이스 카페 리스트 조회                |      |
 | GET    | /cafe/ranking/{length}                                    | 평점 높은순. 카페 리스트 3개 조회              |      |
 | POST   | /cafe/nearbycafe                                          | 지도에서 1KM 이내 반경 조회                    | 소연 |
-| GET    | /plus/{length}                                            | 플러스 주제 리스트 조회(최신순)                | 소연  |
+| GET    | /plus/{length}                                            | 플러스 주제 리스트 조회 (최신순)                | 소연  |
 | GET    | /plus/{plus_subject_id}/detail                            | 플러스 해당 주제 게시글 상세 조회               | 소연  |
-| GET    | /plus/{plus_subject_id}/contents                          | 플러스 해당 주제 컨텐츠 조회                   | 소연 |
+| GET    | /plus/{plus_subject_id}/contents                          | 플러스 해당 주제 컨텐츠 리스트 조회                   | 소연 |
 | GET    | /search/{keyword}                                         | 카페 및 컨셉 검색                              |      |
 | GET    | /category/location/{district_id}? <br>concept={concept_id}&menu={menu_id} | 카테고리화 카페 리스트 조회                      | 선필 |
 | GET    | /category/district                                        | 지역구 리스트 조회                                 | 선필 |
