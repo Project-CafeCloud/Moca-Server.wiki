@@ -98,9 +98,8 @@
 | GET    | /plus/{length}                                            | 플러스 주제 리스트 조회(최신순)                | 소연  |
 | GET    | /plus/{plus_subject_id}/detail                            | 플러스 해당 주제 게시글 상세 조회               | 소연  |
 | GET    | /plus/{plus_subject_id}/contents                          | 플러스 해당 주제 컨텐츠 조회                   | 소연 |
-| GET    | /plus/{plus_contents_id}/image                            | 플러스 컨텐츠 이미지 리스트 조회                | 소연  |
 | GET    | /search/{keyword}                                         | 카페 및 컨셉 검색                              |      |
-| GET    |            | 필터링된 카페 리스트 조회                      |      |
+| GET    |                          | 필터링된 카페 리스트 조회                      |      |
 | POST   | /review                                                   | 리뷰 글 작성                                   | 지연 |
 | GET    | /review/{review_id}                                       | 리뷰 상세 조회                                 | 지연 |
 | GET    | /review/{cafe_id}/all                                     | 카페에서 리뷰 모아보기                         | 지연 |
