@@ -92,7 +92,7 @@
 | GET    | /cafe/pick/{cafe_id}/detail                               | 검증카페 상세 정보 조회                        | 선필 |
 | GET    | /cafe/pick/{cafe_id}/image                                | 검증카페 이미지 조회                           | 선필 |
 | GET    | /cafe/pick/{cafe_id}/evaluate/                            | 검증카페 인증위원 평가 리스트                  | 선필 |
-| GET    | /cafe/pick/{cafe_id}/<br>evaluate/barista/{barista_id}    | 특정 인증 평가 정보 조회                       | 선필 |
+| GET    | /cafe/pick/{cafe_id}/<br>evaluate/barista/{barista_id}    | 검증카페 인증위원 평가 상세 조회                      | 선필 |
 | GET    | /cafe/{cafe_id}/image                                     | 해당 카페 이미지 리스트 조회                   | 선필 |
 | GET    | /cafe/{cafe_id}/detail                                    | 해당 카페 정보 조회                            | 선필 |
 | GET    | /cafe/{cafe_id}/signiture                                 | 해당 카페 시그니처 메뉴 리스트                 | 선필 |
