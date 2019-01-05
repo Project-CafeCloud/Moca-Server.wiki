@@ -75,8 +75,8 @@
 | GET    | /coupon                                                   | 쿠폰 조회                                      | 선필 |
 | DELETE | /coupon                                                   | 쿠폰 사용해서 삭제                             | 선필 |
 | POST    | /user/{user_id}/follow                                   | 팔로우하기                                    | 지연 |
-| GET    | /user/{user_id}/following                                 | 팔로잉 조회                                    | 지연 |
-| GET    | /user/{user_id}/follower                                  | 팔로워 조회                                    | 지연 |
+| GET    | /user/{user_id}/following                                 | 팔로잉 리스트 조회                                    | 지연 |
+| GET    | /user/{user_id}/follower                                  | 팔로워 리스트 조회                                    | 지연 |
 | GET    | /search/{user_id}/following                               | 팔로잉 검색                                    |      |
 | GET    | /search/{user_id}/follower                                | 팔로워 검색                                    |      |
 | POST   | /message/{user_id}                                        | 쪽지 보내기                                    |      |
