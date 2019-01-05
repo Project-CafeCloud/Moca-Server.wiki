@@ -52,7 +52,8 @@
 - 커뮤니티 관련
   - [유저 피드 조회](유저피드조회)
   - [소셜 피드 조회](소셜피드조회)
-
+- 지도 관련
+  - [1KM 반경 조회]
 <br>
 
 ## path 요약
@@ -76,8 +77,8 @@
 | POST    | /user/{user_id}/follow                                   | 팔로우하기                                    | 지연 |
 | GET    | /user/{user_id}/following                                 | 팔로잉 리스트 조회                                    | 지연 |
 | GET    | /user/{user_id}/follower                                  | 팔로워 리스트 조회                                    | 지연 |
-| GET    | /search/{user_id}/following                               | 팔로잉 검색                                    |      |
-| GET    | /search/{user_id}/follower                                | 팔로워 검색                                    |      |
+| GET    | /search/{user_id}/following                               | 팔로잉 검색                                    | 지연  |
+| GET    | /search/{user_id}/follower                                | 팔로워 검색                                    | 지연  |
 | POST   | /message/{user_id}                                        | 쪽지 보내기                                    |      |
 | GET    | /message                                                  | 쪽지 조회                                      |      |
 | GET    | /message/{user_id}                                        | 상대방과 주고 받은 메세지 조회                   |      |
@@ -94,7 +95,7 @@
 | GET    | /cafe/{cafe_id}/signiture                                 | 해당 카페 시그니처 메뉴 리스트                 | 선필 |
 | GET    | /cafe/hot_place/{hot_place_id}                            | 해당 핫플레이스 카페 리스트 조회                |      |
 | GET    | /cafe/ranking/{length}                                    | 평점 높은순. 카페 리스트 3개 조회              |      |
-| POST   | /cafe/nearbycafe                                          | 지도에서 3KM 이내 반경 조회                    | 소연 |
+| POST   | /cafe/nearbycafe                                          | 지도에서 1KM 이내 반경 조회                    | 소연 |
 | GET    | /plus/{length}                                            | 플러스 주제 리스트 조회(최신순)                | 소연  |
 | GET    | /plus/{plus_subject_id}/detail                            | 플러스 해당 주제 게시글 상세 조회               | 소연  |
 | GET    | /plus/{plus_subject_id}/contents                          | 플러스 해당 주제 컨텐츠 조회                   | 소연 |
