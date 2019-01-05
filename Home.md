@@ -109,8 +109,9 @@
 | GET    | /category/menu                                            | 주 메뉴 리스트 조회                               | 선필 |
 | POST   | /review                                                   | 리뷰 글 작성                                   | 지연 |
 | GET    | /review/{review_id}                                       | 리뷰 상세 조회                                 | 지연 |
-| GET    | /review/{cafe_id}/all                                     | 카페에서 리뷰 모아보기                         | 지연 |
-| GET    | /review/{cafe_id}/best                                    | 카페 리뷰 베스트 3개 조회                      | 지연 |
+| GET    | /review/{cafe_id}/all                                     | 리뷰 최신순으로 모두 조회                         | 지연 |
+| GET    | /review/{cafe_id}/best                                    | 리뷰 베스트 3개 조회                         | 지연 |
+| POST    | /review/{cafe_id}/like                                   | 리뷰 좋아요/취소                             | 지연 |
 | GET    | /review/{review_id}/comment                               | 댓글 상세 조회                                 | 지연 |
 | POST   | /review/{review_id}/comment                               | 댓글 작성                                      | 지연 |
 | GET    | /feed/user/{user_id}                                      | 유저 피드 보기                                 | 지연 |
