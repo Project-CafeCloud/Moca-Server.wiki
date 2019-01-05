@@ -93,7 +93,7 @@
 | GET    | /cafe/ranking/{length}                                       | 평점 높은순. 카페 리스트 3개 조회              |      |
 | POST   | /cafe/nearbycafe                                             | 지도에서 3KM 이내 반경 조회                    | 소연 |
 | GET    | /plus/{length}                                               | 플러스 주제 리스트 조회(최신순)                | 소연  |
-| GET    | /plus/{plus_subject_id}/detail                               | 플러스 해당 주제 게시글 상세 조회 (상단 텍스트, 이미지)       | 소연  |
+| GET    | /plus/{plus_subject_id}/detail                               | 플러스 해당 주제 게시글 상세 조회               | 소연  |
 | GET    | /plus/{plus_subject_id}/contents                             | 플러스 해당 주제 컨텐츠 조회                   | 소연 |
 | GET    | /plus/{plus_contents_id}/image                               | 플러스 컨텐츠 이미지 리스트 조회                | 소연  |
 | GET    | /search/{keyword}                                            | 카페 및 컨셉 검색                              |      |
