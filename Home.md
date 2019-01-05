@@ -77,11 +77,11 @@
 | GET    | /search/{user_id}/follower                                   | 팔로워 검색                                    |      |
 | POST   | /message/{user_id}                                         | 쪽지 보내기                                    |      |
 | GET    | /message                                                     | 쪽지 조회                                      |      |
-| GET    | /message/{user_id}                                         | 상대방과 주고 받은 메세지 조회                 |      |
+| GET    | /message/{user_id}                                         | 상대방과 주고 받은 메세지 조회                   |      |
 | GET    | /push                                                        | 푸시 알림                                      |      |
 | GET    | /hot_place                                                   | 핫플레이스  조회                               | 선필 |
 | GET    | /district                                                    | 지역구 아이디 조회                             | 선필 |
-| GET    | /cafe/pick/{length}                                          | 인기 있는 검증 카페 리스트  조회 (-1일때 전체) | 선필 |
+| GET    | /cafe/pick/{length}                                          | 검증 카페 리스트  조회 (인기순)               | 선필 |
 | GET    | /cafe/pick/{cafe_id}/detail                                  | 검증카페 상세 정보 조회                        | 선필 |
 | GET    | /cafe/pick/{cafe_id}/image                                   | 검증카페 이미지 조회                           | 선필 |
 | GET    | /cafe/pick/evaluate/{cafe_id}                                | 검증카페 인증위원 평가 리스트                  | 선필 |
@@ -89,7 +89,7 @@
 | GET    | /cafe/{cafe_id}/image                                        | 해당 카페 이미지 리스트 조회                   | 선필 |
 | GET    | /cafe/{cafe_id}/detail                                       | 해당 카페 정보 조회                            | 선필 |
 | GET    | /cafe/{cafe_id}/signiture                                    | 해당 카페 시그니처 메뉴 리스트                 | 선필 |
-| GET    | /cafe/hot_place/{hot_place_id}                               | 해당 핫플레이스 카페 리스트 조회               |      |
+| GET    | /cafe/hot_place/{hot_place_id}                               | 해당 핫플레이스 카페 리스트 조회                |      |
 | GET    | /cafe/ranking/{length}                                       | 평점 높은순. 카페 리스트 3개 조회              |      |
 | POST   | /cafe/nearbycafe                                             | 지도에서 3KM 이내 반경 조회                    | 소연 |
 | GET    | /plus/{length}                                               | 플러스 주제 리스트 조회(최신순)                | 소연  |
