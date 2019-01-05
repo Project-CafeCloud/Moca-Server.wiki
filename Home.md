@@ -91,10 +91,11 @@
 | GET    | /cafe/{cafe_id}/signiture                                    | 해당 카페 시그니처 메뉴 리스트                 | 선필 |
 | GET    | /cafe/hot_place/{hot_place_id}                               | 해당 핫플레이스 카페 리스트 조회               |      |
 | GET    | /cafe/ranking/{length}                                       | 평점 높은순. 카페 리스트 3개 조회              |      |
-| POST   | /cafe/nearbycafe                                             | 지도에서 3KM 이내 반경 조회                    | 소연 |      |
-| GET    | /plus/{length}                                               | 에디터 작성 게시글  조회(최신순)(-1일때 전체)  |      |
-| GET    | /plus/{plus_subject_id}/detail                               | 해당 주제 게시글 상단 텍스트, 이미지           |      |
-| GET    | /plus/cafe/{plus_subject_id}                                 | 해당 게시글 카페 리스트 조회                   |      |
+| POST   | /cafe/nearbycafe                                             | 지도에서 3KM 이내 반경 조회                    | 소연 |
+| GET    | /plus/{length}                                               | 플러스 주제 리스트 조회(최신순)                | 소연  |
+| GET    | /plus/{plus_subject_id}/detail                               | 플러스 해당 주제 게시글 상세 조회 (상단 텍스트, 이미지)       | 소연  |
+| GET    | /plus/{plus_subject_id}/contents                             | 플러스 해당 주제 컨텐츠 조회                   | 소연 |
+| GET    | /plus/{plus_contents_id}/image                               | 플러스 컨텐츠 이미지 리스트 조회                | 소연  |
 | GET    | /search/{keyword}                                            | 카페 및 컨셉 검색                              |      |
 | GET    |  | 필터링된 카페 리스트 조회                      |      |
 | POST   | /review                                                      | 리뷰 글 작성                                   | 지연 |
