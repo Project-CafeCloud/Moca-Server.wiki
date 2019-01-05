@@ -81,8 +81,8 @@
 | POST    | /user/{user_id}/follow                                   | 팔로우/언팔로우하기                                    | 지연 |
 | GET    | /user/{user_id}/following                                 | 팔로잉 리스트 조회                                    | 지연 |
 | GET    | /user/{user_id}/follower                                  | 팔로워 리스트 조회                                    | 지연 |
-| GET    | /search/{user_id}/following                               | 팔로잉 검색                                    | 지연  |
-| GET    | /search/{user_id}/follower                                | 팔로워 검색                                    | 지연  |
+| GET    | /search/{user_id}/following                               | 팔로잉 검색                                    |   |
+| GET    | /search/{user_id}/follower                                | 팔로워 검색                                    |   |
 | POST   | /message/{user_id}                                        | 쪽지 보내기                                    |      |
 | GET    | /message                                                  | 쪽지 조회                                      |      |
 | GET    | /message/{user_id}                                        | 상대방과 주고 받은 메세지 조회                   |      |
