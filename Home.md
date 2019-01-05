@@ -21,10 +21,12 @@
   - [멤버십 적립](멤버십적립)
   - [쿠폰 리스트 조회](쿠폰리스트조회)
   - [쿠폰 사용](쿠폰사용)
-- 컨셉 및 핫플레이스 및 지역 관련
+- 카테고리 관련
   - [핫플레이스 리스트 조회](핫플레이스조회)
   - [컨셉 리스트 조회](컨셉조회)
   - [지역구 리스트 조회](지역구조회)
+  - [주메뉴 리스트 조회](주메뉴조회)
+  - [필터링된 카페 조회](필터링된카페조회)
 - 카페 관련
   - [카페 상세 조회](카페상세조회)
   - [카페 이미지 리스트 조회](카페이미지조회)
@@ -83,7 +85,6 @@
 | GET    | /message/{user_id}                                        | 상대방과 주고 받은 메세지 조회                   |      |
 | GET    | /push                                                     | 푸시 알림                                      |      |
 | GET    | /hot_place                                                | 핫플레이스  조회                               | 선필 |
-| GET    | /district                                                 | 지역구 아이디 조회                             | 선필 |
 | GET    | /cafe/pick/{length}                                       | 검증 카페 리스트  조회 (인기순)               | 선필 |
 | GET    | /cafe/pick/{cafe_id}/detail                               | 검증카페 상세 정보 조회                        | 선필 |
 | GET    | /cafe/pick/{cafe_id}/image                                | 검증카페 이미지 조회                           | 선필 |
@@ -99,7 +100,10 @@
 | GET    | /plus/{plus_subject_id}/detail                            | 플러스 해당 주제 게시글 상세 조회               | 소연  |
 | GET    | /plus/{plus_subject_id}/contents                          | 플러스 해당 주제 컨텐츠 조회                   | 소연 |
 | GET    | /search/{keyword}                                         | 카페 및 컨셉 검색                              |      |
-| GET    |                          | 필터링된 카페 리스트 조회                      |      |
+| GET    | /category/location/{address_district_id}<br/>?concept = {concept_id}&concept = {concept_id}&<br/>menu={menu_id}&menu={menu_id} | 필터링된 카페 리스트 조회                      | 선필 |
+| GET    | /category/district                                           | 구 리스트 조회                                 | 선필 |
+| GET    | /category/concept                                            | 컨셉 리스트 조회                               | 선필 |
+| GET    | /category/menu                                               | 메뉴 리스트 조회                               | 선필 |
 | POST   | /review                                                   | 리뷰 글 작성                                   | 지연 |
 | GET    | /review/{review_id}                                       | 리뷰 상세 조회                                 | 지연 |
 | GET    | /review/{cafe_id}/all                                     | 카페에서 리뷰 모아보기                         | 지연 |
