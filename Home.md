@@ -65,7 +65,6 @@
 | 메소드 | 경로                                                         | 설명                                           | 완료 |
 | ------ | --------------------------------------------------------- | ------------------------------------------ | ------- |
 | POST   | /login                                                    | 로그인                                         | 소연 |
-| GET    | /user/{user_id}                                           | 회원 정보 조회                                 | 소연 |
 | POST   | /user                                                     | 회원  가입                                     | 소연 |
 | DELETE | /user/{user_id}                                           | 회원 정보 삭제                                 | 소연 |
 | GET    | /user/{user_id}/mypage                                    | 마이페이지 조회                                | 소연 |
@@ -79,7 +78,7 @@
 | DELETE | /coupon                                                   | 쿠폰 사용해서 삭제                             | 선필 |
 | POST   | /coupon/auth                                              | 쿠폰 인증 테이블에 등록                        | 선필 |
 | DELETE | /coupon/auth                                              | 쿠폰 인증 테이블에서 삭제                      | 선필 |
-| POST    | /user/{user_id}/follow                                   | 팔로우하기                                    | 지연 |
+| POST    | /user/{user_id}/follow                                   | 팔로우/언팔로우하기                                    | 지연 |
 | GET    | /user/{user_id}/following                                 | 팔로잉 리스트 조회                                    | 지연 |
 | GET    | /user/{user_id}/follower                                  | 팔로워 리스트 조회                                    | 지연 |
 | GET    | /search/{user_id}/following                               | 팔로잉 검색                                    | 지연  |
@@ -92,7 +91,7 @@
 | GET    | /cafe/pick/{length}                                       | 검증 카페 리스트  조회 (인기순)               | 선필 |
 | GET    | /cafe/pick/{cafe_id}/detail                               | 검증카페 상세 정보 조회                        | 선필 |
 | GET    | /cafe/pick/{cafe_id}/image                                | 검증카페 이미지 조회                           | 선필 |
-| GET    | /cafe/pick/{cafe_id}/evaluate/                             | 검증카페 인증위원 평가 리스트                  | 선필 |
+| GET    | /cafe/pick/{cafe_id}/evaluate/                            | 검증카페 인증위원 평가 리스트                  | 선필 |
 | GET    | /cafe/pick/{cafe_id}/<br>evaluate/barista/{barista_id}    | 특정 인증 평가 정보 조회                       | 선필 |
 | GET    | /cafe/{cafe_id}/image                                     | 해당 카페 이미지 리스트 조회                   | 선필 |
 | GET    | /cafe/{cafe_id}/detail                                    | 해당 카페 정보 조회                            | 선필 |
