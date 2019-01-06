@@ -16,7 +16,7 @@
   - [팔로우 / 언팔로우하기](팔로우하기)
   - [팔로워 리스트 조회](팔로워조회)
   - [팔로잉 리스트 조회](팔로잉조회)
-  - 인기 유저 조회 (팔로워 많은 순)
+  - [인기 유저 조회 (팔로워 많은 순)](인기유저조회)
 - 멤버십 및 쿠폰 관련
   - [멤버십 리스트 조회](멤버십리스트조회)
   - [멤버십 적립](멤버십적립)
@@ -87,8 +87,8 @@
 | DELETE | /coupon                                                   | 쿠폰 사용해서 삭제                             | 선필 |
 | POST   | /coupon/auth                                              | 쿠폰 인증 테이블에 등록                        | 선필 |
 | DELETE | /coupon/auth                                              | 쿠폰 인증 테이블에서 삭제                      | 선필 |
-| GET    | /user/best                                                | 인기 유저 조회 (팔로워 많은 순)                                    |   |
-| POST   | /user/{user_id}/follow                                   | 팔로우/언팔로우하기                                    | 지연 |
+| GET    | /user/best                                                | 인기 유저 조회 (팔로워 많은 순)                                    | 지연 |
+| POST   | /user/{user_id}/follow                                    | 팔로우/언팔로우하기                                    | 지연 |  
 | GET    | /user/{user_id}/following                                 | 팔로잉 리스트 조회                                    | 지연 |
 | GET    | /user/{user_id}/follower                                  | 팔로워 리스트 조회                                    | 지연 |
 | GET    | /search/{user_id}/following                               | 팔로잉 검색                                    |   |
