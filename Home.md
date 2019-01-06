@@ -80,9 +80,9 @@
 | PUT    | /user/{user_id}/mypage                                    | 마이페이지 수정                                | 소연 |
 | GET    | /membership                                               | 맴버십 조회                                    | 선필 |
 | POST   | /membership                                               | 멤버십 적립                                    | 선필 |
-| GET    | /user/scrap                                               | 스크랩(찜)한 카페 조회                         |      |
-| POST   | /user/{cafe_id}/scrap                                     | 스크랩(찜)한 카페 생성                         |      |
-| DELETE | /user/{cafe_id}/scrap                                     | 스크랩(찜)한 카페 삭제                         |      |
+| GET    | /user/scrap                                               | 스크랩(찜)한 카페 조회                          | 소연    |
+| POST   | /user/{cafe_id}/scrap                                     | 스크랩(찜)한 카페 생성                          | 소연    | 
+| DELETE | /user/{cafe_id}/scrap                                     | 스크랩(찜)한 카페 삭제                          | 소연    |
 | GET    | /coupon                                                   | 쿠폰 조회                                      | 선필 |
 | DELETE | /coupon                                                   | 쿠폰 사용해서 삭제                             | 선필 |
 | POST   | /coupon/auth                                              | 쿠폰 인증 테이블에 등록                        | 선필 |
