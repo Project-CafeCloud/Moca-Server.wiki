@@ -62,6 +62,9 @@
 - 커뮤니티 관련
   - [유저 피드 조회](유저피드조회)
   - [소셜 피드 조회](소셜피드조회)
+- 검색 관련
+  - 홈에서 카페 검색
+  - 커뮤니티에서 리뷰 및 유저 검색
 
 <br>
 
@@ -69,7 +72,7 @@
 > update date : 2018-01-06 02:00
 
 | 메소드 | 경로                                                         | 설명                                           | 완료 |
-| ------ | --------------------------------------------------------- | ------------------------------------------ | ------- |
+| ------ | --------------------------------------------------------- | ------------------------------------------ | --- |
 | POST   | /login                                                    | 로그인                                         | 소연 |
 | POST   | /user                                                     | 회원  가입                                     | 소연 |
 | DELETE | /user/{user_id}                                           | 회원 정보 삭제                                 | 소연 |
@@ -85,7 +88,7 @@
 | POST   | /coupon/auth                                              | 쿠폰 인증 테이블에 등록                        | 선필 |
 | DELETE | /coupon/auth                                              | 쿠폰 인증 테이블에서 삭제                      | 선필 |
 | GET    | /user/best                                                | 인기 유저 조회 (팔로워 많은 순)                                    |   |
-| POST    | /user/{user_id}/follow                                   | 팔로우/언팔로우하기                                    | 지연 |
+| POST   | /user/{user_id}/follow                                   | 팔로우/언팔로우하기                                    | 지연 |
 | GET    | /user/{user_id}/following                                 | 팔로잉 리스트 조회                                    | 지연 |
 | GET    | /user/{user_id}/follower                                  | 팔로워 리스트 조회                                    | 지연 |
 | GET    | /search/{user_id}/following                               | 팔로잉 검색                                    |   |
@@ -107,11 +110,12 @@
 | GET    | /cafe/best/scrap                                          | 인기 카페 조회 (찜 순)                            |    |
 | GET    | /cafe/best/review                                         | 인기 카페 조회 (리뷰개수 순)                            |    |
 | GET    | /cafe/ranking/{length}                                    | 평점 높은순. 카페 리스트 3개 조회              |      |
-| POST   | /cafe/nearbycafe                                          | 지도에서 1KM 이내 반경 조회                    | 소연 |
-| GET    | /plus/{length}                                            | 플러스 주제 리스트 조회 (최신순)                | 소연  |
-| GET    | /plus/{plus_subject_id}/detail                            | 플러스 해당 주제 게시글 상세 조회               | 소연  |
+| POST   | /cafe/nearbycafe                                          | 지도에서 1KM 이내 반경 조회                     | 소연 |
+| GET    | /plus/{length}                                            | 플러스 주제 리스트 조회 (최신순)                  | 소연  |
+| GET    | /plus/{plus_subject_id}/detail                            | 플러스 해당 주제 게시글 상세 조회                  | 소연  |
 | GET    | /plus/{plus_subject_id}/contents                          | 플러스 해당 주제 컨텐츠 리스트 조회                   | 소연 |
-| GET    | /search/{keyword}                                         | 카페 및 컨셉 검색                              |      |
+| GET    | /search/cafe/{keyword}                                    | 홈에서 카페 검색                                    | 선필 |
+| GET    | /search/community/{keyword}                               | 커뮤니티에서 리뷰 및 회원 검색                              | 선필 |
 | GET    | /category/location/{district_id}? <br>concept={concept_id}&menu={menu_id} | 카테고리화 카페 리스트 조회                      | 선필 |
 | GET    | /category/district                                        | 지역구 리스트 조회                                 | 선필 |
 | GET    | /category/concept                                         | 컨셉 리스트 조회                               | 선필 |
@@ -120,7 +124,7 @@
 | GET    | /review/{review_id}                                       | 리뷰 상세 조회                                 | 지연 |
 | GET    | /review/{cafe_id}/all                                     | 리뷰 최신순으로 모두 조회                         | 지연 |
 | GET    | /review/{cafe_id}/best                                    | 리뷰 베스트 3개 조회                         | 지연 |
-| POST    | /review/{cafe_id}/like                                   | 리뷰 좋아요/취소                             | 지연 |
+| POST   | /review/{cafe_id}/like                                   | 리뷰 좋아요/취소                             | 지연 |
 | GET    | /review/{review_id}/comment                               | 댓글 상세 조회                                 | 지연 |
 | POST   | /review/{review_id}/comment                               | 댓글 작성                                      | 지연 |
 | GET    | /feed/user/{user_id}                                      | 유저 피드 보기                                 | 지연 |
