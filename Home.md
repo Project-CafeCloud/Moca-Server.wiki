@@ -16,6 +16,7 @@
   - [팔로우 / 언팔로우하기](팔로우하기)
   - [팔로워 리스트 조회](팔로워조회)
   - [팔로잉 리스트 조회](팔로잉조회)
+  - 인기 유저 조회 (팔로워 많은 순)
 - 멤버십 및 쿠폰 관련
   - [멤버십 리스트 조회](멤버십리스트조회)
   - [멤버십 적립](멤버십적립)
@@ -37,6 +38,8 @@
   - 찜한 카페 조회
   - 카페 찜하기
   - 카페 찜하기 취소
+  - 인기 카페 조회 (찜 개수 순 -home)
+  - 인기 카페 조회 (리뷰 개수 순 -community)
 - 검증카페 관련 (Pick)
   - [검증카페 베스트 조회](검증카페베스트조회)
   - [검증카페 상세 조회](검증카페상세조회)
@@ -81,6 +84,7 @@
 | DELETE | /coupon                                                   | 쿠폰 사용해서 삭제                             | 선필 |
 | POST   | /coupon/auth                                              | 쿠폰 인증 테이블에 등록                        | 선필 |
 | DELETE | /coupon/auth                                              | 쿠폰 인증 테이블에서 삭제                      | 선필 |
+| GET    | /user/best                                                | 인기 유저 조회 (팔로워 많은 순)                                    |   |
 | POST    | /user/{user_id}/follow                                   | 팔로우/언팔로우하기                                    | 지연 |
 | GET    | /user/{user_id}/following                                 | 팔로잉 리스트 조회                                    | 지연 |
 | GET    | /user/{user_id}/follower                                  | 팔로워 리스트 조회                                    | 지연 |
@@ -100,6 +104,8 @@
 | GET    | /cafe/{cafe_id}/detail                                    | 해당 카페 정보 조회                            | 선필 |
 | GET    | /cafe/{cafe_id}/signiture                                 | 해당 카페 시그니처 메뉴 리스트                 | 선필 |
 | GET    | /cafe/hot_place/{hot_place_id}                            | 해당 핫플레이스 카페 리스트 조회                |      |
+| GET    | /cafe/best/scrap                                          | 인기 카페 조회 (찜 순)                            |    |
+| GET    | /cafe/best/review                                         | 인기 카페 조회 (리뷰개수 순)                            |    |
 | GET    | /cafe/ranking/{length}                                    | 평점 높은순. 카페 리스트 3개 조회              |      |
 | POST   | /cafe/nearbycafe                                          | 지도에서 1KM 이내 반경 조회                    | 소연 |
 | GET    | /plus/{length}                                            | 플러스 주제 리스트 조회 (최신순)                | 소연  |
