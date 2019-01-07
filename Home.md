@@ -67,8 +67,8 @@
   - [유저 피드 조회](유저피드조회)
   - [소셜 피드 조회](소셜피드조회)
 - 검색 관련
-  - 홈에서 카페 검색
-  - 커뮤니티에서 리뷰 및 유저 검색
+  - [홈에서 카페 검색](홈검색)
+  - [커뮤니티에서 리뷰 및 유저 검색](커뮤니티검색)
 
 <br>
 
@@ -110,10 +110,10 @@
 | GET    | /cafe/pick/{cafe_id}/<br>evaluate/barista/{barista_id}    | 검증카페 인증위원 평가 상세 조회                      | 선필 |
 | GET    | /cafe/{cafe_id}/image                                     | 해당 카페 이미지 리스트 조회                   | 선필 |
 | GET    | /cafe/{cafe_id}/detail                                    | 해당 카페 정보 조회                            | 선필 |
-| GET    | /cafe/{cafe_id}/signiture                                 | 해당 카페 시그니처 메뉴 리스트                 | 선필 |
-| GET    | /cafe/hot_place/{hot_place_id}                            | 해당 핫플레이스 카페 리스트 조회                |      |
+| GET    | /cafe/{cafe_id}/signiture                                 | 해당 카페 시그니처 메뉴 리스트                    | 선필 |
+| GET    | /cafe/hot_place/{hot_place_id}                            | 해당 핫플레이스 카페 리스트 조회                   |      |
 | GET    | /cafe/best/{flag}                                         | 인기 카페 조회 (찜 순 / 리뷰개수 순)                            | 지연 |
-| GET    | /cafe/ranking/{length}                                    | 평점 높은순. 카페 리스트 3개 조회              |      |
+| GET    | /cafe/ranking/{length}                                    | 평점 높은순. 카페 리스트 3개 조회                 |      |
 | POST   | /cafe/nearbycafe                                          | 지도에서 1KM 이내 반경 조회                     | 소연 |
 | GET    | /plus/{length}                                            | 플러스 주제 리스트 조회 (최신순)                  | 소연  |
 | GET    | /plus/{plus_subject_id}/detail                            | 플러스 해당 주제 게시글 상세 조회                  | 소연  |
