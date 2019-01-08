@@ -5,7 +5,7 @@
 <br>
 
 ## 기능
-> update date : 2018-01-08 22:00
+> update date : 2018-01-09 00:00
 
 - 유저 관련
   - [로그인](로그인)
@@ -81,7 +81,7 @@
 <br>
 
 ## path 요약
-> update date : 2018-01-08 22:00
+> update date : 2018-01-09 00:00
 
 | 메소드 | 경로                                                         | 설명                                           | 완료 |
 | ------ | --------------------------------------------------------- | ------------------------------------------ | --- |
@@ -118,9 +118,9 @@
 | GET    | /cafe/{cafe_id}/image                                     | 해당 카페 이미지 리스트 조회                     | 선필 | 
 | GET    | /cafe/{cafe_id}/detail                                    | 해당 카페 정보 조회                            | 선필 |
 | GET    | /cafe/{cafe_id}/signiture                                 | 해당 카페 시그니처 메뉴 리스트                    | 선필 |
-| GET    | /cafe/hot_place/{hot_place_id}                            | 해당 핫플레이스 카페 리스트 조회                   |      |
+| GET    | /cafe/hot_place/{hot_place_id}                            | 해당 핫플레이스 카페 리스트 조회                   | 선필 |
 | GET    | /cafe/best/{flag}                                         | 인기 카페 조회 (찜 순 / 리뷰개수 순)                            | 지연 |
-| GET    | /cafe/ranking/{length}                                    | 평점 높은순. 카페 리스트 3개 조회                 |      |
+| GET    | /cafe/ranking/{length}                                    | 평점 높은순. 카페 리스트 3개 조회                 | 선필 |
 | POST   | /cafe/nearbycafe                                          | 지도에서 1KM 이내 반경 조회                     | 소연 |
 | GET    | /plus/{length}                                            | 플러스 주제 리스트 조회 (최신순)                  | 소연 |
 | GET    | /plus/{plus_subject_id}/detail                            | 플러스 해당 주제 게시글 상세 조회                  | 소연 |
