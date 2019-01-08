@@ -132,7 +132,9 @@
 | GET    | /category/concept                                         | 컨셉 리스트 조회                               | 선필 |
 | GET    | /category/menu                                            | 주 메뉴 리스트 조회                               | 선필 |
 | POST   | /review                                                   | 리뷰 글 작성                                   | 지연 |
-| GET    | /review/{review_id}                                       | 리뷰 상세 조회                                 | 지연 |
+| PUT    | /review/{review_id}                                       | 리뷰 글 수정                                   | 지연 |
+| DELETE | /review/{review_id}                                       | 리뷰 글 삭제                                   | 지연 |
+| GET    | /review/{review_id}/detail                                | 리뷰 상세 조회                                 | 지연 |
 | GET    | /review/{cafe_id}/all                                     | 리뷰 최신순으로 모두 조회                         | 지연 |
 | GET    | /review/{cafe_id}/best                                    | 리뷰 베스트 3개 조회                           | 지연 |
 | POST   | /review/{cafe_id}/like                                    | 리뷰 좋아요/취소                               | 지연 |
