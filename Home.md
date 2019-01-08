@@ -5,7 +5,7 @@
 <br>
 
 ## 기능
-> update date : 2018-01-07 21:00
+> update date : 2018-01-08 22:00
 
 - 유저 관련
   - [로그인](로그인)
@@ -81,7 +81,7 @@
 <br>
 
 ## path 요약
-> update date : 2018-01-07 21:00
+> update date : 2018-01-08 22:00
 
 | 메소드 | 경로                                                         | 설명                                           | 완료 |
 | ------ | --------------------------------------------------------- | ------------------------------------------ | --- |
@@ -137,6 +137,8 @@
 | GET    | /review/{cafe_id}/best                                    | 리뷰 베스트 3개 조회                           | 지연 |
 | POST   | /review/{cafe_id}/like                                    | 리뷰 좋아요/취소                               | 지연 |
 | GET    | /review/{review_id}/comment                               | 댓글 상세 조회                                 | 지연 |
-| POST   | /review/{review_id}/comment                               | 댓글 작성                                      | 지연 |
+| POST   | /review/comment                                           | 댓글 작성                                      | 지연 |
+| PUT    | /review/comment/{comment_id}                              | 댓글 수정                                    | 지연 |
+| DELETE | /review/comment/{comment_id}                              | 댓글 삭제                                      | 지연 |
 | GET    | /feed/user/{user_id}                                      | 유저 피드 보기                                 | 지연 |
 | GET    | /feed/social                                              | 소셜 피드 보기                                 | 지연 |
