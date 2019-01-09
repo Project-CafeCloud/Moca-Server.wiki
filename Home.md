@@ -110,8 +110,8 @@
 | POST   | /message                                                  | 쪽지 보내기                                    | 소연 |
 | GET    | /message                                                  | 쪽지 리스트 조회                                      | 소연 |
 | GET    | /message/{user_id}                                        | 상대방과 주고 받은 메세지 조회                    | 소연 | 
-| GET    | /push                                                     | 푸시 알림                                      |      |
-| GET    | /report                                                   | 리뷰 및 댓글 신고기능                                      |      |
+| GET    | /push                                                     | 푸시 알림                                      | 소연 |
+| GET    | /report/{flag}                                            | 유저/리뷰/댓글 신고기능                                      | 지연 |
 | GET    | /hot_place                                                | 모든 핫플레이스 리스트 조회                                | 선필 |
 | GET    | /hot_place/best                                           | 추천 핫플레이스 리스트 조회                               | 지연 |
 | GET    | /cafe/hot_place/{hot_place_id}                            | 해당 핫플레이스 카페 리스트 조회                   | 선필 |
