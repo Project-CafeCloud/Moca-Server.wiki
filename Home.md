@@ -92,7 +92,7 @@
 | POST   | /user                                                     | 회원 가입                                     | 소연 |
 | GET    | /user/{user_id}                                           | 회원 정보 조회                                 | 지연 |
 | DELETE | /user/{user_id}                                           | 회원 정보 삭제                                 | 소연 |
-| GET    | /user/{user_id}/mypage                                    | 마이페이지 조회                                | 소연 |
+| GET    | /user/mypage                                              | 마이페이지 조회                                   | 소연 |
 | PUT    | /user/{user_id}/mypage                                    | 마이페이지 수정                                | 소연 |
 | GET    | /membership                                               | 맴버십 조회                                    | 선필 |
 | POST   | /membership                                               | 멤버십 적립                                    | 선필 |
